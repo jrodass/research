@@ -112,6 +112,26 @@
   {
     "year": "2026",
     "publication_date": "2026-01-01",
+    "title": "DE LA IDEA A LA PUBLICACIÓN CIENTÍFICA GUÍA PRÁCTICA PARA DESARROLLAR PROYECTOS DE GRADO, TESIS Y ARTÍCULOS CIENTÍFICOS",
+    "journal": "",
+    "doi": "10.63624/risei.book-978-9907-817-36-2",
+    "url": "https://doi.org/10.63624/risei.book-978-9907-817-36-2",
+    "type": "Book",
+    "authors": "Mariuxi Vinueza-Morales, Ana Eva Chacón-Luna, José Antonio Flores-Poveda, Jorge Rodas‐Silva",
+    "open_access": false,
+    "citations": 0,
+    "abstract": "Esta obra acompaña al lector en el proceso completo de investigación en el campo de la tecnología educativa, desde la formulación de una idea inicial hasta la presentación de un trabajo de titulación o de un manuscrito susceptible de publicación en una revista científica. Está dirigida principalmente a estudiantes de maestrías en Educación, en su mayoría docentes en ejercicio, así como a tutores, miembros de tribunales y docentes de asignaturas de investigación. Parte de una constatación recurrente en el posgrado: muchos maestrantes conocen los conceptos metodológicos, pero encuentran dificultades para convertirlos en decisiones coherentes dentro de su propio estudio. Por ello, el libro presenta la investigación como una secuencia de decisiones encadenadas, en la que la línea de investigación, el problema, los objetivos, el diseño, los instrumentos y el análisis responden a una misma lógica. Se organiza en cuatro capítulos que abordan la formulación del problema, la construcción del estado del conocimiento, el diseño metodológico y el análisis de datos, y la comunicación de los resultados en un informe de titulación o en un artículo científico. Desarrolla en paralelo dos rutas, el artículo científico y el proyecto de investigación, y sigue un mismo caso a lo largo de la obra. Incluye ejemplos comentados, errores frecuentes, actividades de aplicación, listas de verificación, plantillas y orientaciones para el uso responsable de la inteligencia artificial en la investigación.",
+    "sources": [
+      "ORCID",
+      "OpenAlex"
+    ],
+    "title_aliases": [],
+    "summary_es": "Esta obra acompaña al lector en el proceso completo de investigación en el campo de la tecnología educativa, desde la formulación de una idea inicial hasta la presentación de un trabajo de titulación o de un manuscrito susceptible de publicación en una revista científica. Está dirigida principalmente a estudiantes de maestrías en Educación, en su mayoría docentes en ejercicio, así como a tutores, miembros de tribunales y docentes de asignaturas de investigación.",
+    "summary_en": "Esta obra acompaña al lector en el proceso completo de investigación en el campo de la tecnología educativa, desde la formulación de una idea inicial hasta la presentación de un trabajo de titulación o de un manuscrito susceptible de publicación en una revista científica. Está dirigida principalmente a estudiantes de maestrías en Educación, en su mayoría docentes en ejercicio, así como a tutores, miembros de tribunales y docentes de asignaturas de investigación."
+  },
+  {
+    "year": "2026",
+    "publication_date": "2026-01-01",
     "title": "MINERÍA DE DATOS Y APRENDIZAJE AUTÓMATICO FUNDAMENTOS Y EJERCICIOS",
     "journal": "",
     "doi": "10.63624/risei.book-978-9907-817-51-5",
@@ -128,24 +148,6 @@
     "title_aliases": [],
     "summary_es": "Esta publicación examina «MINERÍA DE DATOS Y APRENDIZAJE AUTÓMATICO FUNDAMENTOS Y EJERCICIOS». A partir de su título y registro bibliográfico en el registro científico indexado, aborda el problema de investigación planteado y presenta aportes relevantes para su campo académico y profesional.",
     "summary_en": "This publication examines “MINERÍA DE DATOS Y APRENDIZAJE AUTÓMATICO FUNDAMENTOS Y EJERCICIOS”. Based on its title and bibliographic record in the indexed scientific record, it addresses the stated research problem and presents findings relevant to its academic and professional field."
-  },
-  {
-    "year": "2026",
-    "publication_date": "2026",
-    "title": "DE LA IDEA A LA PUBLICACIÓN CIENTÍFICA GUÍA PRÁCTICA PARA DESARROLLAR PROYECTOS DE GRADO, TESIS Y ARTÍCULOS CIENTÍFICOS",
-    "journal": "",
-    "doi": "10.63624/risei.book-978-9907-817-36-2",
-    "url": "https://doi.org/10.63624/risei.book-978-9907-817-36-2",
-    "type": "Book",
-    "authors": "Jorge Rodas-Silva et al.",
-    "open_access": false,
-    "citations": 0,
-    "abstract": "Esta obra acompaña al lector en el proceso completo de investigación en el campo de la tecnología educativa, desde la formulación de una idea inicial hasta la presentación de un trabajo de titulación o de un manuscrito susceptible de publicación en una revista científica. Está dirigida principalmente a estudiantes de maestrías en Educación, en su mayoría docentes en ejercicio, así como a tutores, miembros de tribunales y docentes de asignaturas de investigación. Parte de una constatación recurrente en el posgrado: muchos maestrantes conocen los conceptos metodológicos, pero encuentran dificultades para convertirlos en decisiones coherentes dentro de su propio estudio. Por ello, el libro presenta la investigación como una secuencia de decisiones encadenadas, en la que la línea de investigación, el problema, los objetivos, el diseño, los instrumentos y el análisis responden a una misma lógica. Se organiza en cuatro capítulos que abordan la formulación del problema, la construcción del estado del conocimiento, el diseño metodológico y el análisis de datos, y la comunicación de los resultados en un informe de titulación o en un artículo científico. Desarrolla en paralelo dos rutas, el artículo científico y el proyecto de investigación, y sigue un mismo caso a lo largo de la obra. Incluye ejemplos comentados, errores frecuentes, actividades de aplicación, listas de verificación, plantillas y orientaciones para el uso responsable de la inteligencia artificial en la investigación.",
-    "sources": [
-      "ORCID"
-    ],
-    "summary_es": "Esta obra acompaña al lector en el proceso completo de investigación en el campo de la tecnología educativa, desde la formulación de una idea inicial hasta la presentación de un trabajo de titulación o de un manuscrito susceptible de publicación en una revista científica. Está dirigida principalmente a estudiantes de maestrías en Educación, en su mayoría docentes en ejercicio, así como a tutores, miembros de tribunales y docentes de asignaturas de investigación.",
-    "summary_en": "Esta obra acompaña al lector en el proceso completo de investigación en el campo de la tecnología educativa, desde la formulación de una idea inicial hasta la presentación de un trabajo de titulación o de un manuscrito susceptible de publicación en una revista científica. Está dirigida principalmente a estudiantes de maestrías en Educación, en su mayoría docentes en ejercicio, así como a tutores, miembros de tribunales y docentes de asignaturas de investigación."
   },
   {
     "year": "2025",
@@ -431,7 +433,7 @@
     "authors": "María José Guerrero García, Jorge Rodas-Silva",
     "open_access": true,
     "citations": 13,
-    "abstract": "La inteligencia de negocios a medida que pasa el tiempo adquiere mayor importancia y exige mayor competencia en las organizaciones, hoy en día las empresas tienen la necesidad de aplicar metodologías que se adapten e integren de manera positiva, tomando en consideración que cada negocio tiene sus propios procesos y determinadas actividades, es por ello que este artículo se centra en determinar como arma estratégica una comparativa de las metodologías Bill Inmon y Ralph Kimball, mediante un análisis de las características más importantes tomando parámetros de valoración las capacidades de mejoras, el grado de cumplimiento, objetivos y satisfacción, los avances en tecnologías de información ofrecen herramientas de gran capacidad que se han desarrollado para ello se pretende establecer un análisis estratégico de las herramientas tecnológicas Business Intelligence más utilizadas con el fin de evaluar sus fortalezas y debilidades para así alcanzar la mejora en la toma de decisiones y visión estratégica en cuanto a productividad de las organizaciones. Se obtuvo como resultados la metodología Kimball con un alto puntaje en sus características, debido a que esta metodología está diseñada para garantizar la utilización de los datos de manera rápida y en menor tiempo de implementación, así mismo la herramienta BI con mayor porcentaje en fortalezas fue PowerBI, debido a su visión empresarial, facilidad de uso y visualización e integración de datos.Las metodologías y herramienta de inteligencia de negocios son de vital importancia por que permiten una buena planificación de la producción en cada gestión de procesos, y optimización de costos dando así una mejora en la toma de decisiones.",
+    "abstract": "La inteligencia de negocios a medida que pasa el tiempo adquiere mayor importancia y exige mayor competencia en las organizaciones, hoy en día las empresas tienen la necesidad de aplicar metodologías que se adapten e integren de manera positiva, tomando en consideración que cada negocio tiene sus propios procesos y determinadas actividades, es por ello que este artículo se centra en determinar como arma estratégica una comparativa de las metodologías Bill Inmon y Ralph Kimball, mediante un análisis de las características más importantes tomando parámetros de valoración las capacidades de mejoras, el grado de cumplimiento, objetivos y satisfacción, los avances en tecnologías de información ofrecen herramientas de gran capacidad que se han desarrollado para ello se pretende establecer un análisis estratégico de las herramientas tecnológicas Business Intelligence más utilizadas con el fin de evaluar sus fortalezas y debilidades para así alcanzar la mejora en la toma de decisiones y visión estratégica en cuanto a productividad de las organizaciones. Se obtuvo como resultados la metodología Kimball con un alto puntaje en sus características, debido a que esta metodología está diseñada para garantizar la utilización de los datos de manera rápida y en menor tiempo de implementación, así mismo la herramienta BI con mayor porcentaje en fortalezas fue PowerBI, debido a su visión empresarial, facilidad de uso y visualización e integración de datos. Las metodologías y herramienta de inteligencia de negocios son de vital importancia por que permiten una buena planificación de la producción en cada gestión de procesos, y optimización de costos dando así una mejora en la toma de decisiones.",
     "sources": [
       "Latindex",
       "OpenAlex"
