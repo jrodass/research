@@ -249,7 +249,7 @@
     "type": "Conference Paper",
     "authors": "Jorge Rodas‐Silva, Jorge Antonio Párraga Álava",
     "open_access": false,
-    "citations": 0,
+    "citations": 1,
     "abstract": "Automated helmet detection is essential for verifying compliance with personal protective equipment (PPE) regulations. Real-time detection of helmet use can significantly reduce the risk of injuries caused by falling objects, machinery accidents or other hazards in high-risk environments. In this paper, we explore the impact of Genetic Algorithm (GA) optimization on the computational efficiency and performance of Convolutional Neural Networks (CNNs) for automated helmet detection, ensuring compliance with PPE regulations. Our approach includes a robust data collection and annotation stage, a CNN architecture, and GA-based optimization to fine-tune hyperparameters for improved accuracy and computational efficiency. Experimental results demonstrate that the GA-optimized CNN outperforms the baseline model in accuracy and robustness, particularly under challenging conditions such as normal lighting and angle variation. With 94% accuracy and a 98% AUC, an inference time of 23.5 ms, and a memory footprint of 245 MB, the GA-CNN excels helmet detection.",
     "scopus_eid": "2-s2.0-105033155475",
     "scopus_id": "105033155475",
